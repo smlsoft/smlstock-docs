@@ -1,5 +1,5 @@
 site_name: คู่มือ SML Mobile Stock
-site_description: คู่มือการใช้งานแอป SML Mobile Stock สำหรับ Android (นับสต๊อก รับสินค้า เช็คสินค้า พิมพ์สลิป ส่งเข้า SML ERP)
+site_description: คู่มือการใช้งานแอป SML Mobile Stock สำหรับ Android (นับสต็อก รับสินค้า เช็คสินค้า พิมพ์สลิป ส่งเข้า SML ERP)
 site_url: https://smlsoft.github.io/smlstock-docs/
 use_directory_urls: true
 
@@ -68,10 +68,10 @@ nav:
       - เข้าสู่ระบบ / ออกจากระบบ: user/login.md
       - การสแกน: user/scanning.md
       - สแกนสินค้า (ตะกร้า): user/cart.md
-      - นับสต๊อก: user/count.md
+      - นับสต็อก: user/count.md
       - ตรวจนับ + ปรับปรุงสต็อก: user/stock-adjust.md
       - รับสินค้าตาม PO: user/receive-po.md
-      - รับสินค้าไม่มี PO: user/receive-no-po.md
+      - รับไม่มี PO: user/receive-no-po.md
       - ตรวจสอบและส่ง: user/review-send.md
       - ทำงานแบบออฟไลน์: user/offline.md
       - เช็คสินค้า / ยอดคงเหลือ: user/stock-lookup.md
