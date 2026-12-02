@@ -67,7 +67,9 @@ nav:
       - เริ่มต้นใช้งาน: user/getting-started.md
       - เข้าสู่ระบบ / ออกจากระบบ: user/login.md
       - การสแกน: user/scanning.md
+      - สแกนสินค้า (ตะกร้า): user/cart.md
       - นับสต๊อก: user/count.md
+      - ตรวจนับ + ปรับปรุงสต็อก: user/stock-adjust.md
       - รับสินค้าตาม PO: user/receive-po.md
       - รับสินค้าไม่มี PO: user/receive-no-po.md
       - ตรวจสอบและส่ง: user/review-send.md
@@ -81,7 +83,7 @@ nav:
       - ตั้งค่าเชื่อมต่อ SML ครั้งแรก: admin/first-setup.md
       - หน้าตั้งค่า (ทุกส่วน): admin/settings.md
       - ข้อมูลสินค้าในเครื่อง: admin/master-data.md
-      - รูปแบบเลขที่เอกสาร: admin/doc-format.md
+      - เลขที่เอกสาร: admin/doc-format.md
       - ตั้งค่าเครื่องพิมพ์: admin/printer.md
       - เอกสารเข้า SML ที่ไหน: admin/sml-target.md
   - คำถามที่พบบ่อย / แก้ปัญหา: faq.md

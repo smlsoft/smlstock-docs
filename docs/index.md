@@ -6,13 +6,14 @@ hide:
 
 <div class="hero" markdown>
 <div markdown>
-<span class="eyebrow">คู่มือแอปเวอร์ชัน 2.6.1</span>
+<span class="eyebrow">คู่มือแอปเวอร์ชัน 2.7</span>
 
 # คู่มือ SML Mobile Stock
 
-<p class="lead">นับสต๊อก รับสินค้า เช็คยอดคงเหลือ และพิมพ์สลิปจากมือถือหรือเครื่องสแกน PDA แล้วส่งเข้า <strong>SML ERP</strong> ได้ทันที ไม่มีอินเทอร์เน็ตก็ยังสแกนต่อได้</p>
+<p class="lead">สแกนสินค้าลงตะกร้า แล้วเลือกว่าจะส่งเป็นใบนับสต๊อก ปรับยอด หรือใบรับสินค้า ส่งเข้า <strong>SML ERP</strong> จากมือถือหรือเครื่องสแกน PDA ไม่มีอินเทอร์เน็ตก็ยังสแกนต่อได้</p>
 
 [เริ่มใช้งาน :lucide-arrow-right:](user/getting-started.md){ .md-button .md-button--primary }
+[:lucide-scan-barcode: สแกนสินค้า (ตะกร้า)](user/cart.md){ .md-button }
 [:lucide-download: ดาวน์โหลดแอป](admin/install.md#download){ .md-button }
 [ติดตั้งและตั้งค่า](admin/install.md){ .md-button }
 </div>
@@ -23,17 +24,29 @@ hide:
 
 <div class="grid cards" markdown>
 
+-   :lucide-scan-barcode:{ .card-icon }
+
+    <span class="card-title">[สแกนสินค้า (ตะกร้า)](user/cart.md)</span>
+
+    สแกนลงตะกร้าก่อน แล้วค่อยเลือกว่าจะส่งเป็นใบอะไร
+
 -   :lucide-clipboard-check:{ .card-icon }
 
     <span class="card-title">[นับสต๊อก](user/count.md)</span>
 
     นับสินค้าในคลังหรือที่เก็บ แล้วส่งเป็นใบตรวจนับสินค้า
 
+-   :lucide-wrench:{ .card-icon .amber }
+
+    <span class="card-title">[ตรวจนับ + ปรับปรุงสต็อก](user/stock-adjust.md)</span>
+
+    นับแล้วปรับยอดใน SML ให้ตรงกับที่นับได้ทันที
+
 -   :lucide-truck:{ .card-icon .teal }
 
     <span class="card-title">[รับสินค้าตาม PO](user/receive-po.md)</span>
 
-    ของมาส่งตามใบสั่งซื้อ สแกนเทียบกับยอดค้างรับ
+    ของมาส่งตามใบสั่งซื้อ สแกนเทียบกับยอดค้างรับ ของนอก PO ก็รับได้
 
 -   :lucide-shopping-cart:{ .card-icon .purple }
 
@@ -76,7 +89,7 @@ hide:
 
     1. [ติดตั้งแอป](admin/install.md)
     2. [ตั้งค่าเชื่อมต่อ SML ครั้งแรก](admin/first-setup.md)
-    3. [รูปแบบเลขที่เอกสาร](admin/doc-format.md)
+    3. [เลขที่เอกสาร](admin/doc-format.md)
     4. [ตั้งค่าเครื่องพิมพ์](admin/printer.md)
     5. [เอกสารเข้า SML ที่ไหน](admin/sml-target.md)
     6. [ข้อมูลสินค้าในเครื่อง](admin/master-data.md)
@@ -88,8 +101,8 @@ hide:
     <span class="card-title">ใช้งานประจำวัน</span>
 
     1. [เริ่มต้นใช้งาน](user/getting-started.md) · [เข้าสู่ระบบ](user/login.md)
-    2. [การสแกน](user/scanning.md)
-    3. [นับสต๊อก](user/count.md), [รับสินค้าตาม PO](user/receive-po.md) หรือ [รับสินค้าไม่มี PO](user/receive-no-po.md)
+    2. [การสแกน](user/scanning.md) · [สแกนสินค้า (ตะกร้า)](user/cart.md)
+    3. [นับสต๊อก](user/count.md), [ตรวจนับ + ปรับปรุงสต็อก](user/stock-adjust.md), [รับสินค้าตาม PO](user/receive-po.md) หรือ [รับสินค้าไม่มี PO](user/receive-no-po.md)
     4. [ตรวจสอบและส่ง](user/review-send.md)
     5. [เช็คสินค้า](user/stock-lookup.md)
 
