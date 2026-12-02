@@ -383,3 +383,17 @@
 .md-typeset .download-row p { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 0.4em 0 1.4em; }
 .md-typeset .download-row .md-button { margin: 0; }
 .md-typeset .md-button .twemoji svg { margin: 0 0.3em 0 0; }
+
+/* hover ปุ่มรอง: พื้นฟ้าอ่อน ตัวอักษรสีหลัก (เดิมเป็นขาวบนขาว) */
+.md-typeset .md-button:not(.md-button--primary):hover,
+.md-typeset .md-button:not(.md-button--primary):focus {
+  background: var(--sml-tint);
+  border-color: var(--md-primary-fg-color);
+  color: var(--md-primary-fg-color);
+}
+.md-typeset .md-button--primary:hover,
+.md-typeset .md-button--primary:focus {
+  background: var(--md-primary-fg-color--dark);
+  border-color: var(--md-primary-fg-color--dark);
+  color: #fff;
+}
