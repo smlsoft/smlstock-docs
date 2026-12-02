@@ -12,10 +12,10 @@
 
 ทดสอบพิมพ์จริงกับแอปแล้ว ใช้กระดาษ **80 มม.** ทั้งสองรุ่น
 
-| รุ่น | ขนาดกระดาษ | ระยะเลื่อนกระดาษท้ายสลิป (ค่าเริ่มต้น) | ข้อมูลเพิ่มเติม |
-|---|---|---|---|
-| **THERMAL RECEIPT PRINTER รุ่น MTP-3F** | 80 มม. | 7 บรรทัด | [ค้นใน Google :lucide-external-link:](https://www.google.com/search?q=THERMAL+RECEIPT+PRINTER+MTP-3F){ target="_blank" rel="noopener" } |
-| **THERMAL RECEIPT PRINTER รุ่น MP80C1** | 80 มม. | 2 บรรทัด | [ค้นใน Google :lucide-external-link:](https://www.google.com/search?q=THERMAL+RECEIPT+PRINTER+MP80C1){ target="_blank" rel="noopener" } |
+| รุ่น (แตะเพื่อดูรูปและร้านค้าใน Google) | ขนาดกระดาษ | ระยะเลื่อนกระดาษท้ายสลิป (ค่าเริ่มต้น) |
+|---|---|---|
+| [**THERMAL RECEIPT PRINTER รุ่น MTP-3F** :lucide-external-link:](https://www.google.com/search?q=THERMAL+RECEIPT+PRINTER+MTP-3F){ target="_blank" rel="noopener" } | 80 มม. | 7 บรรทัด |
+| [**THERMAL RECEIPT PRINTER รุ่น MP80C1** :lucide-external-link:](https://www.google.com/search?q=THERMAL+RECEIPT+PRINTER+MP80C1){ target="_blank" rel="noopener" } | 80 มม. | 2 บรรทัด |
 
 เครื่องพิมพ์ความร้อน Bluetooth รุ่นอื่นที่รองรับคำสั่ง ESC/POS น่าจะใช้ได้ แต่ยังไม่ได้ทดสอบ ถ้าสลิปพิมพ์ไม่ครบหรือกระดาษเลื่อนมาก/น้อยไป ปรับได้ที่ [ตั้งค่าเครื่องพิมพ์](../admin/printer.md)
 

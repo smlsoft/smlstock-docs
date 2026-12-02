@@ -4,7 +4,7 @@
 
 - รองรับเครื่องพิมพ์ความร้อน **Bluetooth** แบบ ESC/POS ใช้ได้เฉพาะ Android
 - สลิปถูกสร้างเป็น **ภาพ** แล้วส่งไปพิมพ์ ภาษาไทยจึงพิมพ์ได้บนเครื่องพิมพ์ ESC/POS ทั่วไป ไม่ต้องตั้งค่าชุดตัวอักษร
-- รุ่นที่ทดสอบจริงแล้ว: **MP80C1** และ **MTP-3F** (พิมพ์ครบถ้วน) ดูรายละเอียดและลิงก์ข้อมูลที่ [เครื่องพิมพ์ที่ทดสอบแล้ว](../user/printing.md#tested-printers)
+- รุ่นที่ทดสอบจริงแล้ว: [**MP80C1**](https://www.google.com/search?q=THERMAL+RECEIPT+PRINTER+MP80C1){ target="_blank" rel="noopener" } และ [**MTP-3F**](https://www.google.com/search?q=THERMAL+RECEIPT+PRINTER+MTP-3F){ target="_blank" rel="noopener" } (พิมพ์ครบถ้วน) ดูรายละเอียดและลิงก์ข้อมูลที่ [เครื่องพิมพ์ที่ทดสอบแล้ว](../user/printing.md#tested-printers)
 
 ## 1. จับคู่ Bluetooth
 
