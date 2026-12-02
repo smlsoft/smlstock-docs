@@ -65,6 +65,7 @@ nav:
   - หน้าแรก: index.md
   - การใช้งาน:
       - เริ่มต้นใช้งาน: user/getting-started.md
+      - เข้าสู่ระบบ / ออกจากระบบ: user/login.md
       - การสแกน: user/scanning.md
       - นับสต๊อก: user/count.md
       - รับสินค้าตาม PO: user/receive-po.md
@@ -78,10 +79,10 @@ nav:
       - ติดตั้งแอป: admin/install.md
       - เช็คลิสต์ติดตั้งหลายเครื่อง: admin/deploy-checklist.md
       - ตั้งค่าเชื่อมต่อ SML ครั้งแรก: admin/first-setup.md
+      - หน้าตั้งค่า (ทุกส่วน): admin/settings.md
       - ข้อมูลสินค้าในเครื่อง: admin/master-data.md
       - รูปแบบเลขที่เอกสาร: admin/doc-format.md
       - ตั้งค่าเครื่องพิมพ์: admin/printer.md
-      - ตั้งค่าอื่นๆ และเครื่องสแกน: admin/settings.md
       - เอกสารเข้า SML ที่ไหน: admin/sml-target.md
   - คำถามที่พบบ่อย / แก้ปัญหา: faq.md
   - คำศัพท์ในแอป: glossary.md

@@ -80,14 +80,14 @@ hide:
     4. [ตั้งค่าเครื่องพิมพ์](admin/printer.md)
     5. [เอกสารเข้า SML ที่ไหน](admin/sml-target.md)
     6. [ข้อมูลสินค้าในเครื่อง](admin/master-data.md)
-    7. [ตั้งค่าอื่นๆ และเครื่องสแกน](admin/settings.md)
+    7. [หน้าตั้งค่า (ทุกส่วน)](admin/settings.md)
     8. [เช็คลิสต์ติดตั้งหลายเครื่อง](admin/deploy-checklist.md)
 
 -   :lucide-scan-barcode:{ .card-icon }
 
     <span class="card-title">ใช้งานประจำวัน</span>
 
-    1. [เริ่มต้นใช้งาน](user/getting-started.md)
+    1. [เริ่มต้นใช้งาน](user/getting-started.md) · [เข้าสู่ระบบ](user/login.md)
     2. [การสแกน](user/scanning.md)
     3. [นับสต๊อก](user/count.md), [รับสินค้าตาม PO](user/receive-po.md) หรือ [รับสินค้าไม่มี PO](user/receive-no-po.md)
     4. [ตรวจสอบและส่ง](user/review-send.md)
