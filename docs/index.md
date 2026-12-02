@@ -6,7 +6,7 @@ hide:
 
 <div class="hero" markdown>
 <div markdown>
-<span class="eyebrow">คู่มือแอปเวอร์ชัน 2.6</span>
+<span class="eyebrow">คู่มือแอปเวอร์ชัน 2.6.1</span>
 
 # คู่มือ SML Mobile Stock
 
