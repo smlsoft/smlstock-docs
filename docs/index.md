@@ -1,0 +1,100 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="hero" markdown>
+<div markdown>
+<span class="eyebrow">คู่มือแอปเวอร์ชัน 2.6</span>
+
+# คู่มือ SML Mobile Stock
+
+<p class="lead">นับสต๊อก รับสินค้า เช็คยอดคงเหลือ และพิมพ์สลิปจากมือถือหรือเครื่องสแกน PDA แล้วส่งเข้า <strong>SML ERP</strong> ได้ทันที ไม่มีอินเทอร์เน็ตก็ยังสแกนต่อได้</p>
+
+[เริ่มใช้งาน :lucide-arrow-right:](user/getting-started.md){ .md-button .md-button--primary }
+[ติดตั้งและตั้งค่า](admin/install.md){ .md-button }
+</div>
+<figure class="hero-shot"><img src="images/home.png" alt="หน้าหลักของแอป SML Mobile Stock"></figure>
+</div>
+
+## แอปทำอะไรได้
+
+<div class="grid cards" markdown>
+
+-   :lucide-clipboard-check:{ .card-icon }
+
+    <span class="card-title">[นับสต๊อก](user/count.md)</span>
+
+    นับสินค้าในคลังหรือที่เก็บ แล้วส่งเป็นใบตรวจนับสินค้า
+
+-   :lucide-truck:{ .card-icon .teal }
+
+    <span class="card-title">[รับสินค้าตาม PO](user/receive-po.md)</span>
+
+    ของมาส่งตามใบสั่งซื้อ สแกนเทียบกับยอดค้างรับ
+
+-   :lucide-shopping-cart:{ .card-icon .purple }
+
+    <span class="card-title">[รับสินค้าไม่มี PO](user/receive-no-po.md)</span>
+
+    รับของเข้าโดยไม่มีใบสั่งซื้อ เลือกผู้ขายและเงินเชื่อ/เงินสด
+
+-   :lucide-scan-search:{ .card-icon .info }
+
+    <span class="card-title">[เช็คสินค้า](user/stock-lookup.md)</span>
+
+    สแกนดูข้อมูลสินค้าและยอดคงเหลือแต่ละคลัง
+
+-   :lucide-history:{ .card-icon .green }
+
+    <span class="card-title">[ประวัติ](user/history.md)</span>
+
+    ดูใบที่ส่งเข้า SML แล้ว และพิมพ์สลิปซ้ำ
+
+-   :lucide-printer:{ .card-icon .amber }
+
+    <span class="card-title">[พิมพ์สลิป](user/printing.md)</span>
+
+    พิมพ์ใบนับ/ใบรับสินค้าออกเครื่องพิมพ์ความร้อน Bluetooth
+
+</div>
+
+!!! tip "ไม่มีอินเทอร์เน็ตก็สแกนต่อได้"
+    แอปเก็บข้อมูลสินค้าไว้ในเครื่อง สแกนได้แม้ออฟไลน์ ใบที่ทำไว้จะถูกส่งเข้า SML ให้เองเมื่อกลับมาออนไลน์ ดู [ทำงานแบบออฟไลน์](user/offline.md)
+
+## เริ่มจากตรงไหน
+
+<p class="section-lead">ครั้งแรกเริ่มจากติดตั้งและตั้งค่า (ทำเองได้ในไม่กี่นาที) จากนั้นอ่านการใช้งานประจำวัน</p>
+
+<div class="grid cards" markdown>
+
+-   :lucide-settings:{ .card-icon .purple }
+
+    <span class="card-title">ติดตั้งและตั้งค่า (ครั้งแรก)</span>
+
+    1. [ติดตั้งแอป](admin/install.md)
+    2. [ตั้งค่าเชื่อมต่อ SML ครั้งแรก](admin/first-setup.md)
+    3. [รูปแบบเลขที่เอกสาร](admin/doc-format.md)
+    4. [ตั้งค่าเครื่องพิมพ์](admin/printer.md)
+    5. [เอกสารเข้า SML ที่ไหน](admin/sml-target.md)
+    6. [ข้อมูลสินค้าในเครื่อง](admin/master-data.md)
+    7. [ตั้งค่าอื่นๆ และเครื่องสแกน](admin/settings.md)
+    8. [เช็คลิสต์ติดตั้งหลายเครื่อง](admin/deploy-checklist.md)
+
+-   :lucide-scan-barcode:{ .card-icon }
+
+    <span class="card-title">ใช้งานประจำวัน</span>
+
+    1. [เริ่มต้นใช้งาน](user/getting-started.md)
+    2. [การสแกน](user/scanning.md)
+    3. [นับสต๊อก](user/count.md), [รับสินค้าตาม PO](user/receive-po.md) หรือ [รับสินค้าไม่มี PO](user/receive-no-po.md)
+    4. [ตรวจสอบและส่ง](user/review-send.md)
+    5. [เช็คสินค้า](user/stock-lookup.md)
+
+</div>
+
+:lucide-book-open: ไม่เข้าใจคำไหน ดู [อภิธานศัพท์](glossary.md) · :lucide-printer: อยากได้แบบย่อ ใช้ [สรุป 1 หน้า (พิมพ์แจก)](cheatsheet.md)
+
+!!! question "มีปัญหา?"
+    ดู [คำถามที่พบบ่อย / แก้ปัญหา](faq.md) ชื่อเมนูใน SML อาจต่างกันเล็กน้อยตามรุ่นของ SML ERP ที่ใช้
