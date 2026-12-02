@@ -378,3 +378,8 @@
   .md-typeset .grid.cards > ul > li { box-shadow: none; transform: none; }
   .md-footer, .md-header, .md-tabs, .md-sidebar { display: none !important; }
 }
+
+/* ปุ่มดาวน์โหลด */
+.md-typeset .download-row p { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 0.4em 0 1.4em; }
+.md-typeset .download-row .md-button { margin: 0; }
+.md-typeset .md-button .twemoji svg { margin: 0 0.3em 0 0; }

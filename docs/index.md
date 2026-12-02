@@ -13,6 +13,7 @@ hide:
 <p class="lead">นับสต๊อก รับสินค้า เช็คยอดคงเหลือ และพิมพ์สลิปจากมือถือหรือเครื่องสแกน PDA แล้วส่งเข้า <strong>SML ERP</strong> ได้ทันที ไม่มีอินเทอร์เน็ตก็ยังสแกนต่อได้</p>
 
 [เริ่มใช้งาน :lucide-arrow-right:](user/getting-started.md){ .md-button .md-button--primary }
+[:lucide-download: ดาวน์โหลดแอป](admin/install.md#download){ .md-button }
 [ติดตั้งและตั้งค่า](admin/install.md){ .md-button }
 </div>
 <figure class="hero-shot"><img src="images/home.png" alt="หน้าหลักของแอป SML Mobile Stock"></figure>
@@ -94,7 +95,7 @@ hide:
 
 </div>
 
-:lucide-book-open: ไม่เข้าใจคำไหน ดู [อภิธานศัพท์](glossary.md) · :lucide-printer: อยากได้แบบย่อ ใช้ [สรุป 1 หน้า (พิมพ์แจก)](cheatsheet.md)
+:lucide-book-open: ไม่เข้าใจคำไหน ดู [คำศัพท์ในแอป](glossary.md) · :lucide-printer: อยากได้แบบย่อ ใช้ [สรุป 1 หน้า (พิมพ์แจก)](cheatsheet.md)
 
 !!! question "มีปัญหา?"
     ดู [คำถามที่พบบ่อย / แก้ปัญหา](faq.md) ชื่อเมนูใน SML อาจต่างกันเล็กน้อยตามรุ่นของ SML ERP ที่ใช้
