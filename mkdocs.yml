@@ -69,10 +69,10 @@ nav:
       - การสแกน: user/scanning.md
       - สแกนสินค้า (ตะกร้า): user/cart.md
       - นับสต็อก: user/count.md
-      - ตรวจนับ + ปรับปรุงสต็อก: user/stock-adjust.md
+      - นับสต็อก + ปรับยอดทันที: user/stock-adjust.md
       - รับสินค้าตาม PO: user/receive-po.md
-      - รับไม่มี PO: user/receive-no-po.md
-      - ตรวจสอบและส่ง: user/review-send.md
+      - รับสินค้าไม่มี PO: user/receive-no-po.md
+      - ตรวจก่อนส่ง / ส่งเข้า SML: user/review-send.md
       - ทำงานแบบออฟไลน์: user/offline.md
       - เช็คสินค้า / ยอดคงเหลือ: user/stock-lookup.md
       - ประวัติ: user/history.md

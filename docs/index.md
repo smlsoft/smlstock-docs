@@ -6,11 +6,11 @@ hide:
 
 <div class="hero" markdown>
 <div markdown>
-<span class="eyebrow">คู่มือแอปเวอร์ชัน 2.7.1</span>
+<span class="eyebrow">คู่มือแอปเวอร์ชัน 2.7.2</span>
 
 # คู่มือ SML Mobile Stock
 
-<p class="lead">สแกนสินค้าลงตะกร้า แล้วเลือกตอนส่งว่าจะเป็น นับสต็อก ปรับปรุงสต็อกทันที รับไม่มี PO หรือรับตาม PO ส่งเข้า <strong>SML ERP</strong> จากมือถือหรือเครื่องสแกน PDA ไม่มีอินเทอร์เน็ตก็ยังสแกนต่อได้</p>
+<p class="lead">สแกนสินค้าลงตะกร้า แล้วเลือกตอนส่งว่าจะเป็น นับสต็อก นับสต็อก + ปรับยอดทันที รับสินค้าไม่มี PO หรือรับสินค้าตาม PO ส่งเข้า <strong>SML ERP</strong> จากมือถือหรือเครื่องสแกน PDA ไม่มีอินเทอร์เน็ตก็ยังสแกนต่อได้</p>
 
 [เริ่มใช้งาน :lucide-arrow-right:](user/getting-started.md){ .md-button .md-button--primary }
 [:lucide-scan-barcode: สแกนสินค้า (ตะกร้า)](user/cart.md){ .md-button }
@@ -38,7 +38,7 @@ hide:
 
 -   :lucide-wrench:{ .card-icon .amber }
 
-    <span class="card-title">[ตรวจนับ + ปรับปรุงสต็อก](user/stock-adjust.md)</span>
+    <span class="card-title">[นับสต็อก + ปรับยอดทันที](user/stock-adjust.md)</span>
 
     นับแล้วให้ยอดคงเหลือใน SML ตรงกับที่นับได้ทันที
 
@@ -50,7 +50,7 @@ hide:
 
 -   :lucide-shopping-cart:{ .card-icon .purple }
 
-    <span class="card-title">[รับไม่มี PO](user/receive-no-po.md)</span>
+    <span class="card-title">[รับสินค้าไม่มี PO](user/receive-no-po.md)</span>
 
     รับของเข้าโดยไม่มีใบสั่งซื้อ เลือกผู้ขายและเงินเชื่อ/เงินสด
 
@@ -102,8 +102,8 @@ hide:
 
     1. [เริ่มต้นใช้งาน](user/getting-started.md) · [เข้าสู่ระบบ](user/login.md)
     2. [การสแกน](user/scanning.md) · [สแกนสินค้า (ตะกร้า)](user/cart.md)
-    3. [นับสต็อก](user/count.md), [ตรวจนับ + ปรับปรุงสต็อก](user/stock-adjust.md), [รับสินค้าตาม PO](user/receive-po.md) หรือ [รับไม่มี PO](user/receive-no-po.md)
-    4. [ตรวจสอบและส่ง](user/review-send.md)
+    3. [นับสต็อก](user/count.md), [นับสต็อก + ปรับยอดทันที](user/stock-adjust.md), [รับสินค้าตาม PO](user/receive-po.md) หรือ [รับสินค้าไม่มี PO](user/receive-no-po.md)
+    4. [ตรวจก่อนส่ง / ส่งเข้า SML](user/review-send.md)
     5. [เช็คสินค้า](user/stock-lookup.md)
 
 </div>
