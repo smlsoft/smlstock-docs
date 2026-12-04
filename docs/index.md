@@ -6,14 +6,14 @@ hide:
 
 <div class="hero" markdown>
 <div markdown>
-<span class="eyebrow">คู่มือแอปเวอร์ชัน 2.8.0</span>
+<span class="eyebrow">คู่มือแอปเวอร์ชัน 2.9.0</span>
 
 # คู่มือ SML Mobile Stock
 
-<p class="lead">สแกนสินค้าลงตะกร้า แล้วเลือกตอนส่งว่าจะเป็น นับสต็อก รับสินค้า โอนสินค้า ปรับยอด หรือเบิกสินค้า ส่งเข้า <strong>SML ERP</strong> จากมือถือหรือเครื่องสแกน PDA ไม่มีอินเทอร์เน็ตก็ยังสแกนต่อได้</p>
+<p class="lead">ตรวจนับสต็อก ตรวจทานยอดทีละตัว และรับสินค้าตาม PO หรือไม่มี PO ส่งเข้า <strong>SML ERP</strong> จากมือถือหรือเครื่องสแกน PDA ไม่มีอินเทอร์เน็ตก็ยังสแกนต่อได้</p>
 
 [เริ่มใช้งาน :lucide-arrow-right:](user/getting-started.md){ .md-button .md-button--primary }
-[:lucide-scan-barcode: สแกนสินค้า (ตะกร้า)](user/cart.md){ .md-button }
+[:lucide-clipboard-check: ตรวจนับสต็อก](user/cart.md){ .md-button }
 [:lucide-download: ดาวน์โหลดแอป](admin/install.md#download){ .md-button }
 [ติดตั้งและตั้งค่า](admin/install.md){ .md-button }
 </div>
@@ -24,53 +24,35 @@ hide:
 
 <div class="grid cards" markdown>
 
--   :lucide-scan-barcode:{ .card-icon }
-
-    <span class="card-title">[สแกนสินค้า (ตะกร้า)](user/cart.md)</span>
-
-    สแกนลงตะกร้าก่อน แล้วค่อยเลือกว่าจะส่งเป็นใบอะไร
-
 -   :lucide-clipboard-check:{ .card-icon }
 
-    <span class="card-title">[นับสต็อก](user/count.md)</span>
+    <span class="card-title">[ตรวจนับสต็อก](user/cart.md)</span>
 
-    นับสินค้าในคลังหรือที่เก็บ แล้วส่งเป็นใบตรวจนับสินค้า
+    นับทั้งที่เก็บ แล้วเลือกตอนส่งว่าจะเป็น นับสต็อก หรือ นับสต็อก + ปรับยอดทันที
 
 -   :lucide-wrench:{ .card-icon .amber }
 
     <span class="card-title">[นับสต็อก + ปรับยอดทันที](user/stock-adjust.md)</span>
 
-    นับแล้วให้ยอดคงเหลือใน SML ตรงกับที่นับได้ทันที
+    นับแล้วให้ยอดคงเหลือใน SML ตรงกับที่นับได้ทันที ไม่ต้องเข้า SML
+
+-   :lucide-scan-search:{ .card-icon .info }
+
+    <span class="card-title">[ตรวจทานสต็อก](user/stock-lookup.md)</span>
+
+    สแกนดูยอดคงเหลือแต่ละคลัง ยอดไม่ตรงแก้ทีละตัวแล้วส่งได้เลย
 
 -   :lucide-truck:{ .card-icon .teal }
 
     <span class="card-title">[รับสินค้าตาม PO](user/receive-po.md)</span>
 
-    ของมาส่งตามใบสั่งซื้อ สแกนเทียบกับยอดค้างรับ ของนอก PO ก็รับได้
+    สแกนเทียบยอดค้างรับ ส่งเป็นรับสินค้า หรือซื้อ/ตั้งหนี้ตามราคาใน PO
 
 -   :lucide-shopping-cart:{ .card-icon .purple }
 
     <span class="card-title">[รับสินค้าไม่มี PO](user/receive-no-po.md)</span>
 
     รับของเข้าโดยไม่มีใบสั่งซื้อ เลือกผู้ขายและเงินเชื่อ/เงินสด
-
--   :lucide-arrow-left-right:{ .card-icon .info }
-
-    <span class="card-title">[โอนสินค้า](user/transfer.md)</span>
-
-    ย้ายของไปคลังหรือที่เก็บอื่น ต้นทางลด ปลายทางเพิ่ม
-
--   :lucide-package-minus:{ .card-icon .amber }
-
-    <span class="card-title">[ปรับยอด / เบิกสินค้า](user/adjust-issue.md)</span>
-
-    เพิ่มหรือลดยอดพร้อมเหตุผล หรือเบิกของไปใช้ภายใน
-
--   :lucide-scan-search:{ .card-icon .info }
-
-    <span class="card-title">[เช็คสินค้า](user/stock-lookup.md)</span>
-
-    สแกนดูข้อมูลสินค้าและยอดคงเหลือแต่ละคลัง
 
 -   :lucide-history:{ .card-icon .green }
 
@@ -113,10 +95,11 @@ hide:
     <span class="card-title">ใช้งานประจำวัน</span>
 
     1. [เริ่มต้นใช้งาน](user/getting-started.md) · [เข้าสู่ระบบ](user/login.md)
-    2. [การสแกน](user/scanning.md) · [สแกนสินค้า (ตะกร้า)](user/cart.md)
-    3. [นับสต็อก](user/count.md), [นับสต็อก + ปรับยอดทันที](user/stock-adjust.md), [รับสินค้าตาม PO](user/receive-po.md), [รับสินค้าไม่มี PO](user/receive-no-po.md), [โอนสินค้า](user/transfer.md) หรือ [ปรับยอด / เบิก](user/adjust-issue.md)
-    4. [ตรวจก่อนส่ง / ส่งเข้า SML](user/review-send.md)
-    5. [เช็คสินค้า](user/stock-lookup.md)
+    2. [การสแกน](user/scanning.md) · [ตรวจนับสต็อก](user/cart.md)
+    3. [ส่งเป็นนับสต็อก](user/count.md) หรือ [นับสต็อก + ปรับยอดทันที](user/stock-adjust.md)
+    4. [ตรวจทานสต็อก](user/stock-lookup.md)
+    5. [รับสินค้าตาม PO](user/receive-po.md) หรือ [รับสินค้าไม่มี PO](user/receive-no-po.md)
+    6. [ตรวจก่อนส่ง / ส่งเข้า SML](user/review-send.md)
 
 </div>
 
